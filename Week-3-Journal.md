@@ -1,4 +1,4 @@
-Antonio Socinski - 9/14/22 - Sys140 
+`Antonio Socinski - 9/14/22 - Sys140 
 
 Memory Management handout:
 Basic Memory management is what it sounds like it manages the memory within a computer. This being said it allocates memory into places where there is vacancy, and keeps track of it.
@@ -158,3 +158,4 @@ Talk about your experience with using flash memory (for example, USB flash drive
 I've used USB flash drives quite often. I have a lot of them and they have a bunch of mixed media embedded into them. And no I don't think it would be a good decision to replace hard drive disks with flash drives. This is because of what I have read about flash drives being able to be corrupted quite quickly whereas with hard drives that doesn't seem to be quite the case.
 
  
+`
